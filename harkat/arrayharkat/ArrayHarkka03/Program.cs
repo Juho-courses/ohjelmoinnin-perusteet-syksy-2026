@@ -1,7 +1,9 @@
 ﻿string[] sanat = new string[3];
 
+string sana;
+
 Console.Write("sana: ");
-string sana = Console.ReadLine();
+sana = Console.ReadLine();
 sanat[0] = sana;
 
 Console.Write("sana: ");

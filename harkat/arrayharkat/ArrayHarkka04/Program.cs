@@ -1,4 +1,4 @@
-﻿string[] juomat = { "maito", "vesi", "limu" };
+﻿string[] juomat = { "maito", "vesi", "limu", "mehu" };
 
 Console.WriteLine("Vaihtoehdot: ");
 
