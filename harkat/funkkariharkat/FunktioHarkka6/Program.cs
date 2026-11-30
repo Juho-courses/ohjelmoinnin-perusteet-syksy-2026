@@ -12,9 +12,9 @@ void LaskeSumma(int[] nums)
     Console.WriteLine(summa);
 }
 
-int LaskeSumma2(int[] nums)
+void LaskeSumma2(int[] nums)
 {
-    return nums.Sum();
+    Console.WriteLine(nums.Sum());
 }
 LaskeSumma([1, 2, 3]);
 LaskeSumma([5, 5]);
